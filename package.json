@@ -56,7 +56,7 @@
   "homepage": "https://github.com/ranjankumarpatel/secure-ls",
   "publishConfig":{"registry":"https://registry.npmjs.org"},
   "dependencies": {
-    "crypto-js": "^3.1.6",
+    "crypto-js": "^4.2.0",
     "lz-string": "^1.4.4"
   }
 }
